@@ -36,7 +36,7 @@ To enable or disable PayPal Checkout button on the cart page:
 
 
 ## Offering PayPal Pay Later
-In addition to regular card payments, you can offer PayPal Pay Later to your shoppers to encourage them to buy more or purchase more expensive products. PayPal Pay Later allows customers to choose between 4 equal installments or equal monthly payments between 6, 12 and 24 months. In either case, you get paid upfront.
+In addition to regular card payments, you can offer PayPal Pay Later to your shoppers to encourage them to buy more or purchase more expensive products. PayPal Pay Later allows customers to choose between 4 equal installments or equal monthly payments between 6, 12, and 24 months. In either case, you get paid upfront.
 
 To use Pay Later, you and your customers have to meet the following requirements:
 
