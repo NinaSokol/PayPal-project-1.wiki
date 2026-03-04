@@ -21,7 +21,7 @@ To start accepting payments with SEPA via Stripe in your Ecwid store:
 1. Once logged in your Stripe account, it will automatically connect with Ecwid. Make sure SEPA is activated in your [Stripe account](https://support.stripe.com/questions/activate-a-new-payment-method).
 1. After connecting SEPA via Stripe, you will be redirected to your Ecwid store. In the **Payment method name at checkout** field you can enter the name under which customers see this payment method at checkout or leave it as SEPA.
 1. Make sure that the Enable this payment method at checkout setting is turned on to display SEPA at checkout.
-1. In the Payment instructions for customers field you can add a description of the SEPA payment method for your customers, it will appear at the checkout.
+1. In the Payment instructions for customers field you can add a description of the SEPA payment method for your customers, it will appear at checkout.
 
 Once everything is set up, you can accept payments with SEPA in your Ecwid store.
 
