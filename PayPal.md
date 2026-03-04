@@ -1,4 +1,24 @@
-# Offering PayPal Express checkout
+# PayPal Checkout
+
+[PayPal](https://www.paypal.com/us/webapps/mpp/home) is a payment provider integrated with Ecwid that allows you to accept credit cards, Venmo mobile payments, or payments directly from customers’ PayPal account balances when they shop in your online store. Shoppers can pay in full or in installments.
+
+When you connect your PayPal account to your Ecwid store, you get the following features:
+
+* **Express checkout**. Instead of filling in checkout fields in your store, customers can log in to their PayPal account and confirm the purchase.
+* **Buy Now Pay Later**. Allow shoppers to split their payments into 4 interest-free, bi-weekly, or monthly payments.
+* **Venmo payments** (US only). A widely used, mobile-friendly payment method that can enhance your business during the rise in mobile shopping.
+* **Ability to pay without a PayPal account**. Buyers will be able to pay by card and the money will still come to your PayPal account.
+* **Country-based payment options for Europe**. Provide shoppers with familiar payment providers for a better customer experience.
+* **Refunds directly from Ecwid admin**. No need to switch to your PayPal account to manage refunds, you can issue refund from the Ecwid admin.
+* **Fraud protection**. Ecwid shares your orders shipment statuses with PayPal to protect you from potential fraudsters who claim they haven’t received the purchase and ask for a money back.
+
+PayPal takes [fees for processing transactions](https://www.paypal.com/us/webapps/mpp/merchant-fees) that vary depending on your currency and location.
+
+***
+
+
+
+## Offering PayPal Express checkout
 Apart from the PayPal standard checkout, you can offer PayPal Express checkout. PayPal Express adds a one-click accelerated checkout button at the beginning of the usual checkout workflow from the shopping cart. That makes the purchase faster for shoppers since they can log in to their PayPal account right away and pay without entering their address on your website.
 
 Here’s how the PayPal Checkout button looks on the checkout page:
@@ -14,7 +34,8 @@ To enable or disable PayPal Checkout button on the cart page:
 ***
 
 
-# Offering PayPal Pay Later
+
+## Offering PayPal Pay Later
 In addition to regular card payments, you can offer PayPal Pay Later to your shoppers to encourage them to buy more or purchase more expensive products. PayPal Pay Later allows customers to choose between 4 equal installments or equal monthly payments between 6, 12 and 24 months. In either case scenario, you get paid upfront.
 
 To use Pay Later, you and your customers have to meet the following requirements:
@@ -37,7 +58,11 @@ To enable or disable the PayPal Pay Later in your store:
 
 That’s it. When customers choose the Pay Later option, they will pay the total in installments, including all discounts, gift cards, shipping costs, and handling fees. PayPal sets a minimum order amount for "Pay in 4" and "Pay Monthly" instalments. You can check the current thresholds on the PayPal website.
 
-# Offering country-specific payment options
+***
+
+
+
+## Offering country-specific payment options
 For all PayPal Business accounts, PayPal provides additional payment options for Europe. Having those options at checkout improves the shopping experience for European customers since they see the familiar payment methods at checkout. Once you connect PayPal, you don’t need to sign up for additional payment methods separately.
 
 Here’s the list of country-based payment options:
