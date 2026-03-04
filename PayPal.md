@@ -10,7 +10,7 @@ When you connect your PayPal account to your Ecwid store, you get the following 
 * **Ability to pay without a PayPal account**. Buyers will be able to pay by card and the money will still come to your PayPal account.
 * **Country-based payment options for Europe**. Provide shoppers with familiar payment providers for a better customer experience.
 * **Refunds directly from Ecwid admin**. No need to switch to your PayPal account to manage refunds, you can issue refund from the Ecwid admin.
-* **Fraud protection**. Ecwid shares your orders shipment statuses with PayPal to protect you from potential fraudsters who claim they haven’t received the purchase and ask for a money back.
+* **Fraud protection**. Ecwid shares your orders shipment statuses with PayPal to protect you from potential fraudsters who claim they haven’t received the purchase and ask for a money back refund.
 
 PayPal takes [fees for processing transactions](https://www.paypal.com/us/webapps/mpp/merchant-fees) that vary depending on your currency and location.
 
