@@ -4,7 +4,7 @@ Single Euro Payments Area (SEPA) Direct Debit is a common payment method in the 
 
 Adding the SEPA payment method to your Ecwid store is one of the first things to consider when selling in Europe. Offering more payment methods is important because buyers tend to abandon checkout if they can’t find their preferred way to pay. Since many customers in the EU use SEPA to pay for their purchases, they may expect to see the SEPA payment option in your store.
 
-To add the SEPA payment option to your store checkout, you can set up SEPA via the Stripe payment gateway. SEPA works with Euro currency only. You can change your Ecwid store currency from the store admin, in **Settings → General → Regional Settings → Currency**.
+To add the SEPA payment option to your store checkout, you can set up SEPA via the Stripe payment gateway. SEPA works with the Euro currency only. You can change your Ecwid store currency from the store admin, in **Settings → General → Regional Settings → Currency**.
 
 ***
 
