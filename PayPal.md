@@ -63,7 +63,7 @@ That’s it. When customers choose the Pay Later option, they will pay the total
 
 
 ## Offering country-specific payment options
-For all PayPal Business accounts, PayPal provides additional payment options for Europe. Having those options at checkout improves the shopping experience for European customers since they see the familiar payment methods at checkout. Once you connect PayPal, you don’t need to sign up for additional payment methods separately.
+For all PayPal Business accounts, PayPal provides additional payment options for Europe. Having those options at checkout improves the shopping experience for European customers since they see familiar payment methods at checkout. Once you connect PayPal, you don’t need to sign up for additional payment methods separately.
 
 Here’s the list of country-based payment options:
 
@@ -74,7 +74,7 @@ Here’s the list of country-based payment options:
 * BLIK (for Poland)
 * Przelewy24 (for Poland)
 
-PayPal shows relevant payment methods for each buyer based on customer location and their device setup like browser language that should match the payment method country. Purchases made with country-based payment methods will be marked accordingly on your Orders page. For example, iDEAL by PayPal. Regardless of the payment method a customer chooses at checkout, PayPal will send the funds to your PayPal account, so you can manage your transactions as usual.
+PayPal shows relevant payment methods for each buyer based on the customer's location and their device setup, like browser language, that should match the payment method country. Purchases made with country-based payment methods will be marked accordingly on your Orders page. For example, iDEAL by PayPal. Regardless of the payment method a customer chooses at checkout, PayPal will send the funds to your PayPal account, so you can manage your transactions as usual.
 
 To enable or disable country-specific payment options at checkout:
 
