@@ -36,7 +36,7 @@ To enable or disable PayPal Checkout button on the cart page:
 
 
 ## Offering PayPal Pay Later
-In addition to regular card payments, you can offer PayPal Pay Later to your shoppers to encourage them to buy more or purchase more expensive products. PayPal Pay Later allows customers to choose between 4 equal installments or equal monthly payments between 6, 12 and 24 months. In either case scenario, you get paid upfront.
+In addition to regular card payments, you can offer PayPal Pay Later to your shoppers to encourage them to buy more or purchase more expensive products. PayPal Pay Later allows customers to choose between 4 equal installments or equal monthly payments between 6, 12 and 24 months. In either case, you get paid upfront.
 
 To use Pay Later, you and your customers have to meet the following requirements:
 
@@ -45,8 +45,8 @@ To use Pay Later, you and your customers have to meet the following requirements
 * The currency of your store matches the currency in your PayPal account.
 * The country you specified in your PayPal account supports the currency of your store. For example, for Euros that could be France, Germany, Italy, or Spain.
 
-Buyers will only see Pay Later if their country and currency align with the country and currency of your store. For example, if your store is from the US, only the US-based shoppers will be able to use Pay Later.
-When you enable PayPal Later, your customers will see the installment payment option on product pages in your store and at checkout. Note that for customers in different countries the Pay Later button name may vary: Pay in 4, 4 x PayPal, Später Bezahlen, Paga in 3 rate, Page en 3 plazos:
+Buyers will only see Pay Later if their country and currency align with the country and currency of your store. For example, if your store is from the US, only US-based shoppers will be able to use Pay Later.
+When you enable PayPal Pay Later, your customers will see the installment payment option on product pages in your store and at checkout. Note that for customers in different countries the Pay Later button name may vary: Pay in 4, 4 x PayPal, Später Bezahlen, Paga in 3 rate, Page en 3 plazos:
 
 ![alt](https://github.com/NinaSokol/PayPal-project-1/blob/main/paypal%20later.png?raw=true)
 
