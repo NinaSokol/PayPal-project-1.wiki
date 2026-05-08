@@ -1,4 +1,4 @@
-# PayPal Checkout
+## PayPal Checkout
 
 [PayPal](https://www.paypal.com/us/webapps/mpp/home) is a payment provider integrated with Ecwid that allows you to accept credit cards, Venmo mobile payments, or payments directly from customers’ PayPal account balances when they shop in your online store. Shoppers can pay in full or in installments.
 
