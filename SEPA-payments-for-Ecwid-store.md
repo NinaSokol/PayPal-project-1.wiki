@@ -1,4 +1,4 @@
-# SEPA: Direct Debit
+##  SEPA: Direct Debit
 
 Single Euro Payments Area (SEPA) Direct Debit is a common payment method in the European Union that allows you to receive online payments in your Ecwid store from European customers using a single bank account. It’s wildly popular in Denmark, Germany, Norway, the UK, Poland, and in other countries that are members of the European Free Trade Association.
 
