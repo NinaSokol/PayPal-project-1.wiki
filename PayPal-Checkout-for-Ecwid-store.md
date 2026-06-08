@@ -1,4 +1,4 @@
-## PayPal Checkout
+## What is PayPal Checkout
 
 [PayPal](https://www.paypal.com/us/webapps/mpp/home) is a payment provider integrated with Ecwid that allows you to accept credit cards, Venmo mobile payments, or payments directly from customers’ PayPal account balances when they shop in your online store. Shoppers can pay in full or in installments.
 
@@ -18,7 +18,7 @@ PayPal takes [fees for processing transactions](https://www.paypal.com/us/webapp
 
 
 
-## Offering PayPal Express checkout
+## How to offer PayPal Express checkout
 Apart from the PayPal standard checkout, you can offer PayPal Express checkout. PayPal Express adds a one-click accelerated checkout button at the beginning of the usual checkout workflow from the shopping cart. That makes the purchase faster for shoppers since they can log in to their PayPal account right away and pay without entering their address on your website.
 
 Here’s how the PayPal Checkout button looks on the checkout page:
@@ -35,7 +35,7 @@ To enable or disable PayPal Checkout button on the cart page:
 
 
 
-## Offering PayPal Pay Later
+## How to offer PayPal Pay Later
 In addition to regular card payments, you can offer PayPal Pay Later to your shoppers to encourage them to buy more or purchase more expensive products. PayPal Pay Later allows customers to choose between 4 equal installments or equal monthly payments between 6, 12, and 24 months. In either case, you get paid upfront.
 
 To use Pay Later, you and your customers have to meet the following requirements:
@@ -62,7 +62,7 @@ That’s it. When customers choose the Pay Later option, they will pay the total
 
 
 
-## Offering country-specific payment options
+## How to offer country-specific payment options
 For all PayPal Business accounts, PayPal provides additional payment options for Europe. Having those options at checkout improves the shopping experience for European customers since they see familiar payment methods at checkout. Once you connect PayPal, you don’t need to sign up for additional payment methods separately.
 
 Here’s the list of country-based payment options:
