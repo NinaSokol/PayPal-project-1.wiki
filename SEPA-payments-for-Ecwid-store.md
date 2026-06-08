@@ -1,4 +1,4 @@
-##  SEPA: Direct Debit
+##  What is SEPA
 
 Single Euro Payments Area (SEPA) Direct Debit is a common payment method in the European Union that allows you to receive online payments in your Ecwid store from European customers using a single bank account. It’s wildly popular in Denmark, Germany, Norway, the UK, Poland, and in other countries that are members of the European Free Trade Association.
 
@@ -9,7 +9,7 @@ To add the SEPA payment option to your store checkout, you can set up SEPA via t
 ***
 
 
-## Setting up SEPA via Stripe
+## How to set up SEPA via Stripe
 
 Stripe is a fast and trustworthy payment gateway that allows you to receive a variety of payment methods from all over the world including credit and debit cards, mobile wallets, and dozens of other options your customers prefer.
 
@@ -28,6 +28,6 @@ Once everything is set up, you can accept payments with SEPA in your Ecwid store
 ***
 
 
-## Accepting SEPA payments
+## How to accept SEPA payments
 
 Your customers will be asked at checkout to provide their IBAN and billing address and click Pay. After the order is placed, it gets the Awaiting Payment status. Usually, SEPA transfers take 1–2 business days. In most cases, the money will be transferred the next business day. As soon as a bank transfers the money to your account, the status of the order in your Ecwid admin will update automatically to Paid.
